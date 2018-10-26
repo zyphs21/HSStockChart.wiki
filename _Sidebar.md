@@ -1,3 +1,3 @@
-# Get Start
+# Getting Started
 
-[Home](#Home)
+[Home](#https://github.com/zyphs21/HSStockChart/wiki/Home)
