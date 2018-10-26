@@ -1,6 +1,3 @@
-Welcome to the HSStockChart wiki!
-# Explanation for 『SampleData』in Demo
-
 The sample data was got form SnowBall by Charles a long time ago. Now SnowBall has changed their JSON data, so you will found a lot different from the JSON data here and the SnowBall's.
 
 Here are some Chinese explanation in kline data: 
