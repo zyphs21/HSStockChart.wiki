@@ -1,5 +1,3 @@
-[TOC]
-
 # Getting Started
 
 * [Getting Started]()
