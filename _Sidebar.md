@@ -1,6 +1,6 @@
 # Getting Started
 
-* [Getting Started]()
+* [Getting Started](https://github.com/zyphs21/HSStockChart/wiki/Getting-Started)
   * [Install HSStockChart]()
 
 # Information
